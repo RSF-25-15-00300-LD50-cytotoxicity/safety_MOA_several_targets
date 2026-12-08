@@ -1,6 +1,4 @@
 library(tidyverse)
-library(rlang)
-library(patchwork)
 library(RMariaDB)
 library(DBI)
 
